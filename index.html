@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="We Academy — Felsefe, psikoloji ve mindfulness'ı harmanlayan bilgelik akademisi.">
+  <title>We Academy — İyilik ve Bilgelik Akademisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Dancing+Script:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo" aria-label="We Academy">
+      <span class="logo-circle">We</span>
+      <span class="logo-wordmark">ACADEMY</span>
+    </a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#" class="nav__link nav__link--active">Ana Sayfa</a></li>
+      <li><a href="#hakkimizda" class="nav__link">Hakkımızda</a></li>
+      <li><a href="#egitmenler" class="nav__link">Eğitmenler</a></li>
+      <li><a href="#blog" class="nav__link">Blog</a></li>
+      <li><a href="#etkinlikler" class="nav__link">Etkinlikler</a></li>
+      <li><a href="#topluluk" class="nav__link">Topluluk</a></li>
+      <li><a href="#iletisim" class="nav__link">İletişim</a></li>
+    </ul>
+    <a href="#tanisma" class="btn btn--red nav__cta">Tanışma Çemberi <span class="nav__cta-icon">❤</span></a>
+    <button class="nav__burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu__inner">
+    <ul class="mobile-menu__list">
+      <li><a href="#" class="mobile-menu__link">Ana Sayfa</a></li>
+      <li><a href="#hakkimizda" class="mobile-menu__link">Hakkımızda</a></li>
+      <li><a href="#egitmenler" class="mobile-menu__link">Eğitmenler</a></li>
+      <li><a href="#blog" class="mobile-menu__link">Blog</a></li>
+      <li><a href="#etkinlikler" class="mobile-menu__link">Etkinlikler</a></li>
+      <li><a href="#topluluk" class="mobile-menu__link">Topluluk</a></li>
+      <li><a href="#iletisim" class="mobile-menu__link">İletişim</a></li>
+      <li><a href="#tanisma" class="mobile-menu__link mobile-menu__link--cta">Tanışma Çemberi</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="hero">
+  <div class="hero__inner">
+
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <span class="hero__title-we">We are</span>
+        <span class="hero__title-now">Now.</span>
+      </h1>
+      <p class="hero__body reveal">Felsefe, psikoloji ve mindfulness'ı harmanlayan We Academy; "Ben"den "Biz"e evrimi ile toplumsal dönüşümün adresi.</p>
+      <div class="hero__cta reveal">
+        <a href="#hakkimizda" class="btn btn--red">
+          Yolculuğumuza Katıl <span class="btn-arrow">→</span>
+        </a>
+        <a href="#blog" class="btn btn--play">
+          <span class="play-icon">▷</span> We Academy'yi Keşfet
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <svg class="hero-svg" viewBox="0 0 460 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="f-blur-xl"><feGaussianBlur stdDeviation="32"/></filter>
+          <filter id="f-blur-lg"><feGaussianBlur stdDeviation="20"/></filter>
+          <filter id="f-blur-md"><feGaussianBlur stdDeviation="10"/></filter>
+          <filter id="f-blur-sm"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <!-- Coral watercolor blob behind face -->
+        <ellipse cx="280" cy="210" rx="145" ry="135" fill="#D9836A" opacity="0.22" filter="url(#f-blur-xl)"/>
+        <ellipse cx="265" cy="200" rx="100" ry="110" fill="#E8967E" opacity="0.18" filter="url(#f-blur-lg)"/>
+        <ellipse cx="300" cy="230" rx="80" ry="75" fill="#CD6B55" opacity="0.14" filter="url(#f-blur-lg)"/>
+        <ellipse cx="290" cy="185" rx="55" ry="50" fill="#E8A488" opacity="0.16" filter="url(#f-blur-md)"/>
+
+        <!-- Secondary warm wash -->
+        <ellipse cx="350" cy="170" rx="65" ry="55" fill="#D4956A" opacity="0.16" filter="url(#f-blur-lg)"/>
+
+        <!-- Green botanical blob top right -->
+        <ellipse cx="400" cy="85" rx="108" ry="90" fill="#4A7C59" opacity="0.22" filter="url(#f-blur-xl)"/>
+        <ellipse cx="418" cy="68" rx="72" ry="58" fill="#5A9068" opacity="0.16" filter="url(#f-blur-lg)"/>
+        <ellipse cx="385" cy="100" rx="55" ry="48" fill="#3D6B4C" opacity="0.12" filter="url(#f-blur-md)"/>
+
+        <!-- Soft pink lower -->
+        <ellipse cx="215" cy="290" rx="75" ry="65" fill="#EDBBAB" opacity="0.13" filter="url(#f-blur-lg)"/>
+
+        <!-- Golden accent dots cluster -->
+        <circle cx="368" cy="248" r="38" fill="#C9973D" opacity="0.12" filter="url(#f-blur-lg)"/>
+
+        <!-- === HEART (watercolor fill) === -->
+        <path d="M 284 345 C 248 316, 222 294, 222 264 C 222 242, 240 228, 258 242 C 267 250, 278 262, 284 262 C 290 262, 301 250, 310 242 C 328 228, 346 242, 346 264 C 346 294, 320 316, 284 345Z"
+          fill="#B02030" opacity="0.42" filter="url(#f-blur-sm)"/>
+        <path d="M 284 342 C 250 314, 226 293, 226 265 C 226 244, 243 231, 260 244 C 269 251, 280 262, 284 262 C 288 262, 299 251, 308 244 C 325 231, 342 244, 342 265 C 342 293, 318 314, 284 342Z"
+          stroke="#8B1C2C" stroke-width="0.9" opacity="0.35"/>
+
+        <!-- Small heart on thread -->
+        <path d="M 188 228 C 184 224, 179 219, 179 215 C 179 211, 183 209, 186 212 C 187 213, 188 215, 188 215 C 188 215, 189 213, 190 212 C 193 209, 197 211, 197 215 C 197 219, 192 224, 188 228Z"
+          fill="#C8273D" opacity="0.6"/>
+
+        <!-- === BOTANICAL LINE ART (top right) === -->
+        <path d="M 405 8 C 400 38, 396 72, 398 108 C 400 144, 408 172, 412 200" stroke="#4A7C59" stroke-width="1.05" stroke-linecap="round"/>
+        <!-- Leaf 1 (large, left of stem) -->
+        <path d="M 402 48 C 378 36, 360 42, 358 58 C 356 72, 374 78, 398 68Z" fill="#5A9068" opacity="0.38" stroke="#3D6B4C" stroke-width="0.75"/>
+        <path d="M 402 48 C 390 52, 376 58, 370 65" stroke="#3D6B4C" stroke-width="0.6" stroke-linecap="round" opacity="0.5"/>
+        <!-- Leaf 2 (right of stem) -->
+        <path d="M 400 82 C 424 68, 444 74, 440 92 C 436 106, 412 106, 400 94Z" fill="#4A7C59" opacity="0.32" stroke="#3D6B4C" stroke-width="0.75"/>
+        <path d="M 400 82 C 410 87, 422 92, 428 98" stroke="#3D6B4C" stroke-width="0.6" stroke-linecap="round" opacity="0.5"/>
+        <!-- Leaf 3 (small) -->
+        <path d="M 402 115 C 424 106, 440 112, 436 126 C 432 138, 410 134, 402 122Z" fill="#5A9068" opacity="0.28" stroke="#3D6B4C" stroke-width="0.65"/>
+        <!-- Side branch -->
+        <path d="M 404 95 C 418 88, 432 84, 442 78" stroke="#4A7C59" stroke-width="0.75" stroke-linecap="round" opacity="0.55"/>
+        <!-- Tiny leaf on branch -->
+        <path d="M 436 78 C 446 72, 452 78, 448 86 C 444 92, 436 88, 436 80Z" fill="#5A9068" opacity="0.3" stroke="#4A7C59" stroke-width="0.55"/>
+        <!-- Lower botanical -->
+        <path d="M 448 398 C 442 375, 438 352, 440 328" stroke="#4A7C59" stroke-width="0.85" stroke-linecap="round" opacity="0.45"/>
+        <path d="M 442 365 C 458 356, 468 364, 464 378 C 460 390, 444 384, 442 372Z" fill="#5A9068" opacity="0.28" stroke="#3D6B4C" stroke-width="0.6"/>
+
+        <!-- === FLOWING RED ORGANIC THREAD === -->
+        <path d="M 130 195 C 152 178, 172 184, 182 200 C 192 216, 186 232, 200 244 C 214 256, 232 252, 244 262 C 258 273, 260 285, 268 298 C 276 311, 290 318, 302 328 C 314 338, 326 346, 334 358 C 342 370, 346 382, 352 395"
+          stroke="#C8273D" stroke-width="0.95" stroke-linecap="round" opacity="0.6"/>
+
+        <!-- === HAIR (line art, flowing upward) === -->
+        <!-- Main strand -->
+        <path d="M 200 148 C 185 122, 176 92, 183 64 C 190 38, 210 22, 232 28 C 250 34, 257 54, 250 76 C 244 94, 230 108, 222 124"
+          stroke="#2C1A0E" stroke-width="1.12" stroke-linecap="round"/>
+        <!-- Second strand -->
+        <path d="M 196 142 C 179 115, 170 83, 176 56 C 182 32, 202 15, 224 20 C 240 24, 248 42, 242 62"
+          stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+        <!-- Third strand (loose) -->
+        <path d="M 204 150 C 190 125, 182 96, 188 70 C 194 46, 212 30, 234 35 C 248 40, 254 58, 248 78"
+          stroke="#2C1A0E" stroke-width="0.7" stroke-linecap="round" opacity="0.42"/>
+        <!-- Wispy fourth strand -->
+        <path d="M 192 136 C 175 110, 168 80, 174 52 C 178 34, 196 18, 216 22"
+          stroke="#2C1A0E" stroke-width="0.55" stroke-linecap="round" opacity="0.3"/>
+        <!-- Hair body connecting to head -->
+        <path d="M 222 124 C 228 136, 228 144, 222 152 C 216 158, 206 158, 200 152 C 196 147, 196 140, 200 136"
+          stroke="#2C1A0E" stroke-width="0.9" opacity="0.5"/>
+        <!-- Hair detail lines -->
+        <path d="M 225 130 C 220 118, 215 108, 218 96" stroke="#2C1A0E" stroke-width="0.5" stroke-linecap="round" opacity="0.3"/>
+        <path d="M 208 140 C 204 128, 200 116, 202 104" stroke="#2C1A0E" stroke-width="0.5" stroke-linecap="round" opacity="0.28"/>
+
+        <!-- === FACE PROFILE (facing right) === -->
+        <path d="M 218 156
+          C 242 148, 268 154, 282 172
+          C 294 188, 294 208, 284 222
+          C 278 232, 270 236, 272 246
+          C 274 253, 280 257, 278 265
+          C 275 272, 268 275, 270 283
+          C 272 291, 278 296, 272 306
+          C 264 318, 248 322, 240 338
+          C 235 349, 236 364, 242 378"
+          stroke="#2C1A0E" stroke-width="1.15" stroke-linecap="round"/>
+
+        <!-- Eyebrow -->
+        <path d="M 265 180 C 272 175, 281 174, 286 178" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+
+        <!-- Eye -->
+        <path d="M 268 190 C 274 185, 282 185, 286 190" stroke="#2C1A0E" stroke-width="0.95" stroke-linecap="round"/>
+        <path d="M 284 189 C 287 186, 290 183, 291 181" stroke="#2C1A0E" stroke-width="0.7" stroke-linecap="round" opacity="0.65"/>
+        <!-- Eye pupil suggestion -->
+        <circle cx="278" cy="190" r="1.5" fill="#2C1A0E" opacity="0.5"/>
+
+        <!-- Nose bridge and tip -->
+        <path d="M 284 222 C 290 230, 294 240, 290 248" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.7"/>
+        <!-- Nostril suggestion -->
+        <path d="M 288 248 C 284 252, 278 253, 275 250" stroke="#2C1A0E" stroke-width="0.7" stroke-linecap="round" opacity="0.55"/>
+
+        <!-- Upper lip -->
+        <path d="M 268 275 C 274 270, 282 270, 286 275" stroke="#2C1A0E" stroke-width="0.88" stroke-linecap="round"/>
+        <!-- Lower lip -->
+        <path d="M 268 275 C 270 281, 276 284, 280 283 C 284 282, 286 279, 286 275" stroke="#2C1A0E" stroke-width="0.8" stroke-linecap="round"/>
+        <!-- Philtrum hint -->
+        <path d="M 268 275 C 264 274, 260 272, 256 268" stroke="#2C1A0E" stroke-width="0.65" stroke-linecap="round" opacity="0.45"/>
+
+        <!-- Chin line -->
+        <path d="M 272 306 C 264 312, 252 315, 248 325 C 244 334, 244 346, 248 358" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round"/>
+
+        <!-- === NECK === -->
+        <path d="M 242 378 C 237 392, 235 410, 238 428 C 240 442, 250 450, 262 454"
+          stroke="#2C1A0E" stroke-width="1.0" stroke-linecap="round"/>
+        <!-- Neck right contour -->
+        <path d="M 272 306 C 276 320, 276 338, 272 355 C 268 372, 260 382, 258 396 C 256 408, 258 422, 265 432"
+          stroke="#2C1A0E" stroke-width="1.0" stroke-linecap="round"/>
+
+        <!-- === SHOULDERS === -->
+        <path d="M 238 428 C 218 436, 188 442, 155 440" stroke="#2C1A0E" stroke-width="1.0" stroke-linecap="round" opacity="0.65"/>
+        <path d="M 265 432 C 290 440, 322 442, 355 436" stroke="#2C1A0E" stroke-width="1.0" stroke-linecap="round" opacity="0.65"/>
+        <!-- Collarbone -->
+        <path d="M 248 452 C 255 447, 262 445, 270 446" stroke="#2C1A0E" stroke-width="0.65" stroke-linecap="round" opacity="0.38"/>
+
+        <!-- === PAINT DROPS & DOTS === -->
+        <circle cx="158" cy="182" r="2.8" fill="#C9973D" opacity="0.42"/>
+        <circle cx="163" cy="195" r="1.6" fill="#C9973D" opacity="0.3"/>
+        <circle cx="155" cy="204" r="1.2" fill="#D4956A" opacity="0.25"/>
+        <circle cx="348" cy="218" r="3.2" fill="#D4956A" opacity="0.35"/>
+        <circle cx="358" cy="232" r="1.8" fill="#C8273D" opacity="0.22"/>
+        <circle cx="370" cy="256" r="4.2" fill="#C9973D" opacity="0.28"/>
+        <circle cx="378" cy="265" r="2.5" fill="#C9973D" opacity="0.22"/>
+        <circle cx="362" cy="270" r="1.8" fill="#C9973D" opacity="0.18"/>
+        <circle cx="402" cy="318" r="2.4" fill="#4A7C59" opacity="0.3"/>
+        <circle cx="384" cy="162" r="2" fill="#C9973D" opacity="0.32"/>
+        <circle cx="148" cy="340" r="1.5" fill="#C8273D" opacity="0.2"/>
+        <circle cx="162" cy="350" r="1" fill="#C8273D" opacity="0.15"/>
+      </svg>
+    </div>
+
+  </div>
+  <div class="hero__scroll" aria-hidden="true"><span class="scroll-line"></span></div>
+</section>
+
+<!-- ══ MİSYON ══ -->
+<section class="mission" id="hakkimizda">
+  <div class="container">
+    <div class="mission__layout">
+      <div class="mission__left">
+        <p class="section-label reveal">Misyonumuz</p>
+        <h2 class="mission__heading reveal">Modern çağın krizlerine karşı bir cevap.</h2>
+        <div class="mission__accent reveal" aria-hidden="true"></div>
+        <p class="mission__lead reveal">Stres, etik yozlaşma ve toplumsal kopukluk çağında; bilgiyi yaşama dönüştüren derin ve insancıl bir ekosistem yaratıyoruz.</p>
+      </div>
+      <div class="mission__cards">
+        <!-- Card 1 -->
+        <div class="m-card reveal">
+          <div class="m-card__illo">
+            <svg viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="60" cy="55" rx="50" ry="44" fill="#D4956A" opacity="0.18" filter="url(#f-blur-xl)"/>
+              <ellipse cx="60" cy="55" rx="40" ry="36" fill="#E8A480" opacity="0.14" filter="url(#f-blur-lg)"/>
+              <!-- Path / road -->
+              <path d="M 30 90 C 38 70, 46 52, 55 38 C 62 28, 70 22, 78 18" stroke="#5A3A1A" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+              <path d="M 40 90 C 48 70, 56 52, 65 38 C 72 28, 80 22, 88 18" stroke="#5A3A1A" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+              <!-- Perspective lines -->
+              <path d="M 30 90 C 33 80, 37 72, 40 68" stroke="#5A3A1A" stroke-width="0.7" stroke-linecap="round" opacity="0.45"/>
+              <!-- Sun / light at end -->
+              <circle cx="72" cy="15" r="8" stroke="#C9973D" stroke-width="0.9" opacity="0.6"/>
+              <path d="M 72 5 L 72 2" stroke="#C9973D" stroke-width="0.8" stroke-linecap="round" opacity="0.5"/>
+              <path d="M 80 8 L 82 6" stroke="#C9973D" stroke-width="0.8" stroke-linecap="round" opacity="0.5"/>
+              <path d="M 83 16 L 86 16" stroke="#C9973D" stroke-width="0.8" stroke-linecap="round" opacity="0.5"/>
+              <!-- Flowers on path -->
+              <circle cx="34" cy="78" r="3" stroke="#C8273D" stroke-width="0.8" opacity="0.5"/>
+              <circle cx="42" cy="68" r="2.2" stroke="#C8273D" stroke-width="0.7" opacity="0.4"/>
+              <!-- Green plants -->
+              <path d="M 20 88 C 16 80, 18 72, 22 70 C 26 68, 28 74, 24 80Z" fill="#4A7C59" opacity="0.35" stroke="#3D6B4C" stroke-width="0.6"/>
+              <path d="M 100 85 C 104 77, 102 69, 98 67 C 94 65, 92 71, 96 77Z" fill="#4A7C59" opacity="0.3" stroke="#3D6B4C" stroke-width="0.6"/>
+            </svg>
+          </div>
+          <h3 class="m-card__title">Eudaimonia Yolculuğu</h3>
+          <p class="m-card__body">Mutluluğun sadece haz olmadığı, potansiyelini gerçekleştirme ve anlam bulma sürecinde olduğu bir yaşam biçimi.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="m-card reveal">
+          <div class="m-card__illo">
+            <svg viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="60" cy="55" rx="50" ry="44" fill="#C8A090" opacity="0.16" filter="url(#f-blur-xl)"/>
+              <!-- Two figures facing each other -->
+              <!-- Left figure -->
+              <circle cx="38" cy="32" r="12" stroke="#5A3A1A" stroke-width="0.9" opacity="0.65"/>
+              <path d="M 38 44 C 36 58, 32 66, 28 80" stroke="#5A3A1A" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+              <path d="M 38 54 C 44 60, 50 60, 54 56" stroke="#5A3A1A" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+              <path d="M 38 54 C 32 60, 26 58, 22 54" stroke="#5A3A1A" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+              <!-- Right figure -->
+              <circle cx="82" cy="32" r="12" stroke="#5A3A1A" stroke-width="0.9" opacity="0.65"/>
+              <path d="M 82 44 C 84 58, 88 66, 92 80" stroke="#5A3A1A" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+              <path d="M 82 54 C 76 60, 70 60, 66 56" stroke="#5A3A1A" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+              <path d="M 82 54 C 88 60, 94 58, 98 54" stroke="#5A3A1A" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+              <!-- Connection arc -->
+              <path d="M 48 28 C 60 18, 72 18, 72 28" stroke="#C8273D" stroke-width="0.8" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.65"/>
+              <!-- Hands reaching (connection) -->
+              <path d="M 50 56 C 55 54, 60 54, 65 56" stroke="#C8273D" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+              <!-- Green dot center -->
+              <circle cx="60" cy="55" r="3.5" fill="#4A7C59" opacity="0.35"/>
+            </svg>
+          </div>
+          <h3 class="m-card__title">"Ben"den "Biz"e</h3>
+          <p class="m-card__body">Bireysel içgörüyü kolektif bilince dönüştürmek; toplumsal sorunlara şefkatli çözümler üretmek.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="m-card reveal">
+          <div class="m-card__illo">
+            <svg viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="60" cy="55" rx="50" ry="44" fill="#7B9E87" opacity="0.14" filter="url(#f-blur-xl)"/>
+              <!-- Tree trunk -->
+              <path d="M 58 92 L 58 62 L 60 42 L 62 62 L 62 92" stroke="#5A3A1A" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+              <!-- Roots -->
+              <path d="M 58 92 C 48 96, 36 98, 28 94" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+              <path d="M 62 92 C 72 96, 84 98, 92 94" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+              <path d="M 60 94 L 60 102" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.5"/>
+              <!-- Canopy (watercolor circle) -->
+              <circle cx="60" cy="36" r="26" fill="#4A7C59" opacity="0.25" filter="url(#f-blur-md)"/>
+              <!-- Tree foliage lines -->
+              <circle cx="60" cy="36" r="22" stroke="#3D6B4C" stroke-width="0.75" opacity="0.45"/>
+              <!-- Branches -->
+              <path d="M 60 62 C 50 55, 42 48, 38 40" stroke="#5A3A1A" stroke-width="0.75" stroke-linecap="round" opacity="0.5"/>
+              <path d="M 60 62 C 70 55, 78 48, 82 40" stroke="#5A3A1A" stroke-width="0.75" stroke-linecap="round" opacity="0.5"/>
+              <path d="M 60 62 C 55 52, 52 44, 52 36" stroke="#5A3A1A" stroke-width="0.65" stroke-linecap="round" opacity="0.4"/>
+              <!-- Leaves -->
+              <path d="M 38 40 C 34 36, 30 38, 32 44 C 34 48, 38 46, 40 42Z" fill="#4A7C59" opacity="0.5"/>
+              <path d="M 82 40 C 86 36, 90 38, 88 44 C 86 48, 82 46, 80 42Z" fill="#4A7C59" opacity="0.5"/>
+              <!-- Small bird -->
+              <path d="M 90 18 C 93 15, 96 15, 98 18" stroke="#5A3A1A" stroke-width="0.65" stroke-linecap="round" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3 class="m-card__title">Köklü Bir Felsefe</h3>
+          <p class="m-card__body">Stoacılık, Budist mindfulness ve pozitif psikolojinin en güçlü araçlarını günlük yaşama entegre etmek.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DEĞERLER ══ -->
+<section class="values" id="degerler">
+  <div class="container">
+    <p class="section-label reveal">Değerlerimiz</p>
+    <div class="values__grid">
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 38C24 38 8 28 8 17C8 11 12 7 18 7C21 7 24 10 24 10C24 10 27 7 30 7C36 7 40 11 40 17C40 28 24 38 24 38Z" stroke="#C8273D" stroke-width="1.1" stroke-linecap="round"/></svg>
+        </div>
+        <span>Şefkat</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="10" stroke="#C8273D" stroke-width="1.1"/><path d="M7 24 C7 20, 14 24, 24 24 C34 24, 41 20, 41 24 C41 28, 34 24, 24 24 C14 24, 7 28, 7 24Z" stroke="#C8273D" stroke-width="0.9" opacity="0.6"/><circle cx="24" cy="24" r="3" fill="#C8273D" opacity="0.4"/></svg>
+        </div>
+        <span>Öz-farkındalık</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 8 L38 24 L24 40 L10 24 Z" stroke="#C8273D" stroke-width="1.1" stroke-linejoin="round"/><path d="M24 14 L32 24 L24 34 L16 24 Z" stroke="#C8273D" stroke-width="0.7" opacity="0.5"/></svg>
+        </div>
+        <span>Dürüstlük</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="17" cy="24" r="10" stroke="#C8273D" stroke-width="1.1"/><circle cx="31" cy="24" r="10" stroke="#C8273D" stroke-width="1.1"/><path d="M22 18 C26 20, 26 28, 22 30" stroke="#C8273D" stroke-width="0.75" opacity="0.5"/></svg>
+        </div>
+        <span>Bağ Kurmak</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="14" width="28" height="22" rx="2" stroke="#C8273D" stroke-width="1.1"/><path d="M10 20 L38 20" stroke="#C8273D" stroke-width="0.8" opacity="0.6"/><path d="M19 14 L19 12" stroke="#C8273D" stroke-width="0.9" stroke-linecap="round"/><path d="M29 14 L29 12" stroke="#C8273D" stroke-width="0.9" stroke-linecap="round"/><path d="M15 28 L22 28" stroke="#C8273D" stroke-width="0.75" stroke-linecap="round" opacity="0.6"/><path d="M15 32 L28 32" stroke="#C8273D" stroke-width="0.75" stroke-linecap="round" opacity="0.6"/></svg>
+        </div>
+        <span>Öğrenme</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><line x1="24" y1="8" x2="24" y2="40" stroke="#C8273D" stroke-width="1.1" stroke-linecap="round"/><line x1="12" y1="22" x2="36" y2="22" stroke="#C8273D" stroke-width="1" stroke-linecap="round"/><ellipse cx="15" cy="30" rx="6" ry="4" stroke="#C8273D" stroke-width="0.8" opacity="0.6"/><ellipse cx="33" cy="30" rx="6" ry="4" stroke="#C8273D" stroke-width="0.8" opacity="0.6"/></svg>
+        </div>
+        <span>Denge</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="#C8273D" stroke-width="1.1"/><path d="M24 8 L24 12 M24 36 L24 40 M8 24 L12 24 M36 24 L40 24" stroke="#C8273D" stroke-width="0.85" stroke-linecap="round"/><circle cx="24" cy="24" r="5" stroke="#C8273D" stroke-width="0.8"/><circle cx="24" cy="24" r="2" fill="#C8273D" opacity="0.4"/></svg>
+        </div>
+        <span>Anlam</span>
+      </div>
+      <div class="v-item reveal">
+        <div class="v-item__circle">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="14" r="6" stroke="#C8273D" stroke-width="1"/><circle cx="10" cy="36" r="6" stroke="#C8273D" stroke-width="1"/><circle cx="38" cy="36" r="6" stroke="#C8273D" stroke-width="1"/><path d="M20 18 C15 24, 12 28, 12 32" stroke="#C8273D" stroke-width="0.75" stroke-linecap="round" opacity="0.6"/><path d="M28 18 C33 24, 36 28, 36 32" stroke="#C8273D" stroke-width="0.75" stroke-linecap="round" opacity="0.6"/><path d="M14 38 C20 42, 28 42, 34 38" stroke="#C8273D" stroke-width="0.75" stroke-linecap="round" opacity="0.6"/></svg>
+        </div>
+        <span>Topluluk</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ EĞİTMENLER ══ -->
+<section class="instructors" id="egitmenler">
+  <div class="container">
+    <div class="instructors__header">
+      <p class="section-label reveal">Eğitmenlerimiz</p>
+      <a href="#" class="instructors__all reveal">Tüm Ekibi Gör <span>→</span></a>
+    </div>
+    <div class="instructors__grid">
+
+      <article class="i-card reveal">
+        <div class="i-card__photo">
+          <div class="i-card__blob i-card__blob--coral"></div>
+          <div class="i-card__blob i-card__blob--gold"></div>
+          <svg class="i-card__silhouette" viewBox="0 0 140 160" fill="none">
+            <circle cx="70" cy="52" r="30" fill="rgba(180,138,104,0.22)"/>
+            <path d="M10 160 C10 118, 30 104, 70 104 C110 104, 130 118, 130 160" fill="rgba(180,138,104,0.18)"/>
+          </svg>
+        </div>
+        <div class="i-card__body">
+          <h3 class="i-card__name">Gürçin Gökçebağ</h3>
+          <p class="i-card__role">Kurucu &amp; Eğitmen</p>
+          <a href="#" class="i-card__cta"><span class="i-cta-circle">+</span></a>
+        </div>
+      </article>
+
+      <article class="i-card reveal">
+        <div class="i-card__photo">
+          <div class="i-card__blob i-card__blob--green"></div>
+          <div class="i-card__blob i-card__blob--sage"></div>
+          <svg class="i-card__silhouette" viewBox="0 0 140 160" fill="none">
+            <circle cx="70" cy="52" r="30" fill="rgba(180,138,104,0.22)"/>
+            <path d="M10 160 C10 118, 30 104, 70 104 C110 104, 130 118, 130 160" fill="rgba(180,138,104,0.18)"/>
+          </svg>
+        </div>
+        <div class="i-card__body">
+          <h3 class="i-card__name">Selin Demir</h3>
+          <p class="i-card__role">Eğitmen</p>
+          <a href="#" class="i-cta-circle">+</a>
+        </div>
+      </article>
+
+      <article class="i-card reveal">
+        <div class="i-card__photo">
+          <div class="i-card__blob i-card__blob--terracotta"></div>
+          <svg class="i-card__silhouette" viewBox="0 0 140 160" fill="none">
+            <circle cx="70" cy="52" r="30" fill="rgba(180,138,104,0.22)"/>
+            <path d="M10 160 C10 118, 30 104, 70 104 C110 104, 130 118, 130 160" fill="rgba(180,138,104,0.18)"/>
+          </svg>
+        </div>
+        <div class="i-card__body">
+          <h3 class="i-card__name">Mert Yıldız</h3>
+          <p class="i-card__role">Eğitmen</p>
+          <a href="#" class="i-cta-circle">+</a>
+        </div>
+      </article>
+
+      <article class="i-card reveal">
+        <div class="i-card__photo">
+          <div class="i-card__blob i-card__blob--rose"></div>
+          <svg class="i-card__silhouette" viewBox="0 0 140 160" fill="none">
+            <circle cx="70" cy="52" r="30" fill="rgba(180,138,104,0.22)"/>
+            <path d="M10 160 C10 118, 30 104, 70 104 C110 104, 130 118, 130 160" fill="rgba(180,138,104,0.18)"/>
+          </svg>
+        </div>
+        <div class="i-card__body">
+          <h3 class="i-card__name">İpek Nazlı</h3>
+          <p class="i-card__role">Eğitmen</p>
+          <a href="#" class="i-cta-circle">+</a>
+        </div>
+      </article>
+
+      <article class="i-card reveal">
+        <div class="i-card__photo">
+          <div class="i-card__blob i-card__blob--coral"></div>
+          <div class="i-card__blob i-card__blob--green"></div>
+          <svg class="i-card__silhouette" viewBox="0 0 140 160" fill="none">
+            <circle cx="70" cy="52" r="30" fill="rgba(180,138,104,0.22)"/>
+            <path d="M10 160 C10 118, 30 104, 70 104 C110 104, 130 118, 130 160" fill="rgba(180,138,104,0.18)"/>
+          </svg>
+        </div>
+        <div class="i-card__body">
+          <h3 class="i-card__name">Can Berkay</h3>
+          <p class="i-card__role">Eğitmen</p>
+          <a href="#" class="i-cta-circle">+</a>
+        </div>
+      </article>
+
+      <article class="i-card reveal">
+        <div class="i-card__photo">
+          <div class="i-card__blob i-card__blob--terracotta"></div>
+          <div class="i-card__blob i-card__blob--sage"></div>
+          <svg class="i-card__silhouette" viewBox="0 0 140 160" fill="none">
+            <circle cx="70" cy="52" r="30" fill="rgba(180,138,104,0.22)"/>
+            <path d="M10 160 C10 118, 30 104, 70 104 C110 104, 130 118, 130 160" fill="rgba(180,138,104,0.18)"/>
+          </svg>
+        </div>
+        <div class="i-card__body">
+          <h3 class="i-card__name">Zeynep Kaya</h3>
+          <p class="i-card__role">Eğitmen</p>
+          <a href="#" class="i-cta-circle">+</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ ARISTOTELES ALINTI ══ -->
+<section class="quote-section">
+  <!-- Watercolor BG layers -->
+  <div class="qs-blob qs-blob--green" aria-hidden="true"></div>
+  <div class="qs-blob qs-blob--coral" aria-hidden="true"></div>
+  <div class="qs-blob qs-blob--gold" aria-hidden="true"></div>
+
+  <div class="quote-section__inner">
+    <div class="qs__left" aria-hidden="true">
+      <!-- Aristotle bust line art -->
+      <svg viewBox="0 0 160 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Head -->
+        <ellipse cx="80" cy="60" rx="32" ry="36" stroke="#2C1A0E" stroke-width="1" opacity="0.7"/>
+        <!-- Hair/laurel wreath -->
+        <path d="M 50 48 C 48 38, 52 28, 60 24 C 68 20, 76 20, 80 22" stroke="#2C1A0E" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 110 48 C 112 38, 108 28, 100 24 C 92 20, 84 20, 80 22" stroke="#2C1A0E" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+        <!-- Beard -->
+        <path d="M 56 72 C 52 80, 52 92, 56 100 C 62 108, 72 114, 80 116 C 88 114, 98 108, 104 100 C 108 92, 108 80, 104 72" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+        <!-- Beard lines -->
+        <path d="M 60 80 C 62 90, 66 102, 72 110" stroke="#2C1A0E" stroke-width="0.55" stroke-linecap="round" opacity="0.4"/>
+        <path d="M 70 76 C 71 88, 72 100, 74 110" stroke="#2C1A0E" stroke-width="0.5" stroke-linecap="round" opacity="0.35"/>
+        <path d="M 80 76 C 80 90, 80 102, 80 112" stroke="#2C1A0E" stroke-width="0.5" stroke-linecap="round" opacity="0.35"/>
+        <path d="M 90 76 C 89 88, 88 100, 86 110" stroke="#2C1A0E" stroke-width="0.5" stroke-linecap="round" opacity="0.35"/>
+        <path d="M 100 80 C 98 90, 94 102, 88 110" stroke="#2C1A0E" stroke-width="0.55" stroke-linecap="round" opacity="0.4"/>
+        <!-- Eyebrows -->
+        <path d="M 60 52 C 65 49, 72 48, 76 50" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+        <path d="M 84 50 C 88 48, 95 49, 100 52" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+        <!-- Eyes -->
+        <path d="M 61 56 C 65 52, 72 52, 76 56" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.7"/>
+        <path d="M 84 56 C 88 52, 95 52, 99 56" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.7"/>
+        <!-- Nose -->
+        <path d="M 78 62 C 76 68, 72 74, 74 78" stroke="#2C1A0E" stroke-width="0.75" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 74 78 C 76 80, 80 80, 82 78" stroke="#2C1A0E" stroke-width="0.7" stroke-linecap="round" opacity="0.5"/>
+        <!-- Mouth -->
+        <path d="M 68 86 C 72 84, 88 84, 92 86" stroke="#2C1A0E" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+        <!-- Neck -->
+        <path d="M 68 96 C 65 108, 62 120, 60 135" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+        <path d="M 92 96 C 95 108, 98 120, 100 135" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+        <!-- Shoulders/robe -->
+        <path d="M 60 135 C 45 142, 24 152, 10 165" stroke="#2C1A0E" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 100 135 C 115 142, 136 152, 150 165" stroke="#2C1A0E" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+        <!-- Robe fold -->
+        <path d="M 60 135 C 65 148, 70 158, 72 170" stroke="#2C1A0E" stroke-width="0.75" stroke-linecap="round" opacity="0.45"/>
+        <path d="M 100 135 C 95 148, 90 158, 88 170" stroke="#2C1A0E" stroke-width="0.75" stroke-linecap="round" opacity="0.45"/>
+        <path d="M 80 140 L 80 175" stroke="#2C1A0E" stroke-width="0.65" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+    </div>
+    <div class="qs__right">
+      <span class="qs__mark" aria-hidden="true">"</span>
+      <blockquote class="qs__text reveal">
+        Mutluluk, erdemin faaliyete geçirilmesinin ürünüdür — ne sahip olduklarımızda ne de başkalarında bulunur; içimizdedir.
+      </blockquote>
+      <cite class="qs__author reveal">— Aristoteles · Nikomakhos'a Etik</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TANIŞMA ÇEMBERİ ══ -->
+<section class="tanisma" id="tanisma">
+  <div class="tanisma__wc-blob" aria-hidden="true"></div>
+  <div class="container">
+    <div class="tanisma__grid">
+
+      <!-- Left text -->
+      <div class="tanisma__left">
+        <p class="section-label reveal">Tanışma Çemberi</p>
+        <h2 class="tanisma__heading reveal">Gerçek bir diyalog, gerçek bir dönüşüm.</h2>
+        <p class="tanisma__sub reveal">Samimi bir ortamda, derin sorularla kendimizi ve birbirimizi keşfediyoruz.</p>
+        <a href="#iletisim" class="btn btn--red tanisma__btn reveal">Çembere Katıl <span>❤</span></a>
+      </div>
+
+      <!-- Center accordion -->
+      <div class="tanisma__accordion">
+        <div class="acc-item reveal">
+          <button class="acc-header" aria-expanded="false">
+            <span class="acc-q">Tanışma Çemberi nedir?</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-body"><p>Şu sıralar kendinle ilgili fark ettiğin bir şey ne? Bu soru, seni yargılamadan gözlemlemeye davet eder. Cevabın herhangi bir şey olabilir — bir alışkanlık, bir his, bir düşünce kalıbı ya da sadece merak ettiğin bir şey.</p></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-header" aria-expanded="false">
+            <span class="acc-q">Kimler katılabilir?</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-body"><p>Seni gerçekten 'görülmüş' hissettiren bir anı hatırlıyor musun? Gerçek bağlantı, anlaşılmakla başlar. Bu soruyla, hayatınızda sizi tam olarak gören biri ya da bir an üzerine derin bir düşünce yolculuğuna çıkıyoruz.</p></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-header" aria-expanded="false">
+            <span class="acc-q">Nasıl çalışırız?</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-body"><p>İyileşme sence bırakmak mı, kabul etmek mi? Bu soru, büyüme ve iyileşme konusundaki kişisel anlayışınızı keşfetmeye davet eder. İkisi arasındaki fark, kişiden kişiye farklı anlamlar taşıyabilir.</p></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-header" aria-expanded="false">
+            <span class="acc-q">Ne konuşuruz?</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-body"><p>Hayatında seni 'yavaşlamaya' davet eden bir deneyim yaşadın mı? Hız çağında yavaşlamak bir cesaret eylemidir. Sizi durduran, nefes almanıza izin veren o anlar çoğu zaman en değerli dönüşümlerin başlangıcıdır.</p></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-header" aria-expanded="false">
+            <span class="acc-q">Ne kazanırsınız?</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-body"><p>İçindeki yargılayıcı sesi en son ne zaman susturmayı başardın? İç eleştirmenle barışmak, öz-şefkatin en önemli adımlarından biridir. Bu soruyla, kendi sesinize olan ilişkinizi keşfediyoruz.</p></div>
+        </div>
+      </div>
+
+      <!-- Right illustration -->
+      <div class="tanisma__illo" aria-hidden="true">
+        <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- BG blob -->
+          <ellipse cx="100" cy="120" rx="90" ry="100" fill="#D4956A" opacity="0.1" filter="url(#f-blur-xl)"/>
+          <!-- Circle of people (4 figures) -->
+          <!-- Top figure -->
+          <circle cx="100" cy="40" r="13" stroke="#2C1A0E" stroke-width="0.9" opacity="0.6"/>
+          <path d="M 100 53 C 98 66, 96 72, 92 82" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 100 60 C 106 64, 112 63, 115 58" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 100 60 C 94 64, 88 63, 85 58" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <!-- Right figure -->
+          <circle cx="162" cy="95" r="13" stroke="#2C1A0E" stroke-width="0.9" opacity="0.6"/>
+          <path d="M 162 108 C 162 121, 158 128, 152 138" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 162 116 C 168 118, 174 116, 176 110" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 162 116 C 155 118, 148 116, 146 110" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <!-- Bottom figure -->
+          <circle cx="100" cy="185" r="13" stroke="#2C1A0E" stroke-width="0.9" opacity="0.6"/>
+          <path d="M 92 176 C 90 164, 92 158, 94 148" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 100 178 C 106 174, 112 175, 115 180" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 100 178 C 94 174, 88 175, 85 180" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <!-- Left figure -->
+          <circle cx="38" cy="95" r="13" stroke="#2C1A0E" stroke-width="0.9" opacity="0.6"/>
+          <path d="M 38 108 C 38 121, 42 128, 48 138" stroke="#2C1A0E" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 38 116 C 32 118, 26 116, 24 110" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 38 116 C 44 118, 50 116, 52 110" stroke="#2C1A0E" stroke-width="0.85" stroke-linecap="round" opacity="0.6"/>
+          <!-- Connecting curved lines (dashed red) -->
+          <path d="M 108 50 C 130 58, 152 72, 158 88" stroke="#C8273D" stroke-width="0.75" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 152 106 C 142 130, 132 150, 114 170" stroke="#C8273D" stroke-width="0.75" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 88 172 C 70 160, 54 142, 44 118" stroke="#C8273D" stroke-width="0.75" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M 42 80 C 58 62, 78 48, 94 44" stroke="#C8273D" stroke-width="0.75" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.6"/>
+          <!-- Center heart -->
+          <path d="M 100 122 C 92 116, 86 110, 86 104 C 86 98, 92 94, 96 98 C 98 100, 100 103, 100 103 C 100 103, 102 100, 104 98 C 108 94, 114 98, 114 104 C 114 110, 108 116, 100 122Z" fill="#C8273D" opacity="0.45"/>
+          <!-- Small heart dots -->
+          <circle cx="130" cy="75" r="3" fill="#C8273D" opacity="0.3"/>
+          <circle cx="68" cy="158" r="3" fill="#C8273D" opacity="0.3"/>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ BLOG + BÜLTEN ══ -->
+<section class="blog-section" id="blog">
+  <div class="container">
+
+    <div class="blog-newsletter-wrap">
+
+      <!-- Blog cards -->
+      <div class="blog__side">
+        <div class="blog__header">
+          <p class="section-label reveal">Haftalık Bilgelik Notları</p>
+        </div>
+        <div class="blog__grid">
+
+          <article class="b-card reveal">
+            <div class="b-card__img">
+              <svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="180" fill="#F0E8DC"/>
+                <ellipse cx="140" cy="90" rx="100" ry="75" fill="#D9836A" opacity="0.18" filter="url(#f-blur-xl)"/>
+                <!-- Reading figure -->
+                <circle cx="110" cy="70" r="18" stroke="#5A3A1A" stroke-width="0.9" opacity="0.55"/>
+                <path d="M 100 88 C 96 104, 92 114, 88 128" stroke="#5A3A1A" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 120 88 C 124 100, 128 108, 132 120" stroke="#5A3A1A" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 110 96 C 118 98, 126 96, 130 90" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <!-- Book/sound waves -->
+                <path d="M 78 65 C 68 56, 64 42, 70 30" stroke="#C8273D" stroke-width="0.8" stroke-linecap="round" opacity="0.35"/>
+                <path d="M 68 70 C 54 58, 50 40, 58 24" stroke="#C8273D" stroke-width="0.65" stroke-linecap="round" opacity="0.22"/>
+                <!-- Botanical right -->
+                <path d="M 220 20 C 215 45, 212 70, 215 95" stroke="#4A7C59" stroke-width="0.85" stroke-linecap="round"/>
+                <path d="M 215 50 C 230 42, 242 48, 238 60 C 234 70, 218 66, 215 56Z" fill="#5A9068" opacity="0.35" stroke="#3D6B4C" stroke-width="0.6"/>
+                <path d="M 215 75 C 200 68, 192 74, 196 86 C 200 96, 214 90, 215 80Z" fill="#4A7C59" opacity="0.3" stroke="#3D6B4C" stroke-width="0.6"/>
+                <!-- Gold dots -->
+                <circle cx="185" cy="130" r="4" fill="#C9973D" opacity="0.3"/>
+                <circle cx="195" cy="140" r="2.5" fill="#C9973D" opacity="0.22"/>
+              </svg>
+            </div>
+            <div class="b-card__body">
+              <div class="b-card__meta"><span class="b-card__cat">Mindfulness</span><span class="b-card__date">28.03.2026</span><span class="b-card__read">2 dk okuma</span></div>
+              <h3 class="b-card__title">Sessizliğin İçindeki Cevap: Neden Kendimizi Duymakta Bu Kadar Zorlanıyoruz?</h3>
+              <a href="#" class="b-card__link">Oku →</a>
+            </div>
+          </article>
+
+          <article class="b-card reveal">
+            <div class="b-card__img">
+              <svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="180" fill="#F0E8DC"/>
+                <ellipse cx="140" cy="90" rx="90" ry="70" fill="#C8A080" opacity="0.16" filter="url(#f-blur-xl)"/>
+                <!-- Mirror / reflection figure -->
+                <circle cx="100" cy="65" r="16" stroke="#5A3A1A" stroke-width="0.9" opacity="0.55"/>
+                <path d="M 92 80 C 88 94, 84 108, 82 122" stroke="#5A3A1A" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 108 80 C 112 94, 114 108, 116 120" stroke="#5A3A1A" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 100 88 C 108 90, 116 88, 120 84" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <!-- Mirror frame -->
+                <ellipse cx="175" cy="80" rx="30" ry="38" stroke="#B48A68" stroke-width="0.9" opacity="0.45"/>
+                <path d="M 175 118 L 175 128" stroke="#B48A68" stroke-width="0.9" stroke-linecap="round" opacity="0.4"/>
+                <path d="M 162 128 L 188 128" stroke="#B48A68" stroke-width="0.85" stroke-linecap="round" opacity="0.4"/>
+                <!-- Reflection in mirror -->
+                <circle cx="175" cy="65" r="12" stroke="#B48A68" stroke-width="0.65" opacity="0.35"/>
+                <path d="M 170 77 C 168 86, 166 92, 164 100" stroke="#B48A68" stroke-width="0.6" stroke-linecap="round" opacity="0.35"/>
+                <path d="M 180 77 C 182 86, 184 92, 186 100" stroke="#B48A68" stroke-width="0.6" stroke-linecap="round" opacity="0.35"/>
+                <!-- Connecting line with hearts -->
+                <path d="M 125 76 C 140 72, 155 72, 148 80" stroke="#C8273D" stroke-width="0.7" stroke-dasharray="3 4" stroke-linecap="round" opacity="0.45"/>
+                <!-- Gold dots -->
+                <circle cx="58" cy="110" r="3.5" fill="#C9973D" opacity="0.3"/>
+                <circle cx="65" cy="122" r="2" fill="#C9973D" opacity="0.22"/>
+              </svg>
+            </div>
+            <div class="b-card__body">
+              <div class="b-card__meta"><span class="b-card__cat">Psikoloji</span><span class="b-card__date">21.03.2026</span><span class="b-card__read">3 dk okuma</span></div>
+              <h3 class="b-card__title">Öz-farkındalık Neden Bir Lüks Değil, Temel Bir İhtiyaç?</h3>
+              <a href="#" class="b-card__link">Oku →</a>
+            </div>
+          </article>
+
+          <article class="b-card reveal">
+            <div class="b-card__img">
+              <svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="180" fill="#F0E8DC"/>
+                <ellipse cx="140" cy="90" rx="95" ry="72" fill="#7B9E87" opacity="0.16" filter="url(#f-blur-xl)"/>
+                <!-- Stoic figure (seated) -->
+                <circle cx="120" cy="58" r="17" stroke="#5A3A1A" stroke-width="0.9" opacity="0.55"/>
+                <path d="M 112 75 C 108 88, 105 100, 100 115" stroke="#5A3A1A" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 128 75 C 134 86, 140 96, 148 108" stroke="#5A3A1A" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 120 83 C 128 84, 136 82, 140 78" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <!-- Thought circles -->
+                <circle cx="170" cy="45" r="16" stroke="#4A7C59" stroke-width="0.8" opacity="0.45"/>
+                <circle cx="192" cy="30" r="10" stroke="#4A7C59" stroke-width="0.7" opacity="0.3"/>
+                <circle cx="208" cy="20" r="5.5" stroke="#4A7C59" stroke-width="0.6" opacity="0.2"/>
+                <!-- Tree of thought -->
+                <path d="M 200 100 L 200 75 C 200 70, 198 65, 195 62" stroke="#3D6B4C" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+                <path d="M 200 85 C 210 78, 218 80, 216 88 C 214 96, 204 90, 200 85Z" fill="#5A9068" opacity="0.3" stroke="#3D6B4C" stroke-width="0.6"/>
+                <!-- Red accent flow -->
+                <path d="M 142 72 C 150 62, 158 55, 160 48" stroke="#C8273D" stroke-width="0.7" stroke-linecap="round" opacity="0.4"/>
+                <!-- Gold dots -->
+                <circle cx="64" cy="140" r="4" fill="#C9973D" opacity="0.28"/>
+                <circle cx="76" cy="152" r="2.5" fill="#C9973D" opacity="0.2"/>
+              </svg>
+            </div>
+            <div class="b-card__body">
+              <div class="b-card__meta"><span class="b-card__cat">Felsefe</span><span class="b-card__date">14.03.2026</span><span class="b-card__read">4 dk okuma</span></div>
+              <h3 class="b-card__title">Stoacılık: Dışarıyı Değil, Kendi Tepkini Yönetmek</h3>
+              <a href="#" class="b-card__link">Oku →</a>
+            </div>
+          </article>
+
+          <article class="b-card reveal">
+            <div class="b-card__img">
+              <svg viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="180" fill="#F0E8DC"/>
+                <ellipse cx="140" cy="90" rx="100" ry="75" fill="#E8B4A0" opacity="0.15" filter="url(#f-blur-xl)"/>
+                <!-- Community figures -->
+                <circle cx="90" cy="62" r="14" stroke="#5A3A1A" stroke-width="0.85" opacity="0.55"/>
+                <path d="M 84 76 C 80 90, 78 100, 76 114" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 96 76 C 100 88, 105 98, 110 110" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <circle cx="160" cy="62" r="14" stroke="#5A3A1A" stroke-width="0.85" opacity="0.55"/>
+                <path d="M 154 76 C 150 90, 148 100, 146 114" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <path d="M 166 76 C 170 88, 172 98, 174 108" stroke="#5A3A1A" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+                <!-- Connection heart -->
+                <path d="M 125 80 C 118 74, 112 68, 112 62 C 112 56, 118 52, 122 56 C 123 58, 125 60, 125 60 C 125 60, 127 58, 128 56 C 132 52, 138 56, 138 62 C 138 68, 132 74, 125 80Z" fill="#C8273D" opacity="0.4"/>
+                <!-- Connection lines -->
+                <path d="M 104 74 C 112 70, 118 70, 122 74" stroke="#C8273D" stroke-width="0.7" stroke-linecap="round" opacity="0.45"/>
+                <path d="M 128 74 C 132 70, 138 70, 146 74" stroke="#C8273D" stroke-width="0.7" stroke-linecap="round" opacity="0.45"/>
+                <!-- Gold dots -->
+                <circle cx="210" cy="100" r="5" fill="#C9973D" opacity="0.28"/>
+                <circle cx="220" cy="112" r="3" fill="#C9973D" opacity="0.2"/>
+                <circle cx="55" cy="140" r="3.5" fill="#D4956A" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="b-card__body">
+              <div class="b-card__meta"><span class="b-card__cat">Topluluk</span><span class="b-card__date">01.03.2026</span><span class="b-card__read">3 dk okuma</span></div>
+              <h3 class="b-card__title">"Ben"den "Biz"e: Küçük Bağların Büyük Dönüşümü</h3>
+              <a href="#" class="b-card__link">Oku →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Newsletter sidebar -->
+      <aside class="nl-box" id="iletisim">
+        <div class="nl-box__illo" aria-hidden="true">
+          <svg viewBox="0 0 160 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="18" width="144" height="56" rx="4" stroke="#B48A68" stroke-width="0.9" opacity="0.35"/>
+            <path d="M 8 22 L 80 58 L 152 22" stroke="#B48A68" stroke-width="0.85" stroke-linecap="round" opacity="0.32"/>
+            <line x1="8" y1="74" x2="48" y2="50" stroke="#B48A68" stroke-width="0.7" stroke-linecap="round" opacity="0.22"/>
+            <line x1="152" y1="74" x2="112" y2="50" stroke="#B48A68" stroke-width="0.7" stroke-linecap="round" opacity="0.22"/>
+            <!-- Heart on envelope -->
+            <path d="M 80 42 C 75 38, 70 34, 70 29 C 70 24, 75 21, 78 24 C 79 25, 80 27, 80 27 C 80 27, 81 25, 82 24 C 85 21, 90 24, 90 29 C 90 34, 85 38, 80 42Z" fill="#C8273D" opacity="0.45"/>
+          </svg>
+        </div>
+        <p class="section-label reveal">Haftalık Bilgelik Notları</p>
+        <h3 class="nl-box__heading reveal">İlham veren içerikler, doğrudan e-postana gelsin.</h3>
+        <form class="nl-box__form" id="nlForm" novalidate>
+          <div class="nl-box__row">
+            <label for="nlEmail" class="sr-only">E-posta adresiniz</label>
+            <input type="email" id="nlEmail" name="email" class="nl-box__input" placeholder="E-posta adresinizi yazın" required autocomplete="email">
+            <button type="submit" class="btn btn--red nl-btn">Abone Ol <span>❤</span></button>
+          </div>
+          <p class="nl-box__error" id="nlError" role="alert">Geçerli bir e-posta giriniz.</p>
+        </form>
+        <p class="nl-box__success" id="nlSuccess">Hoş geldiniz. Bilgelik notları yolda.</p>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ TOPLULUK / ŞEHİRLER ══ -->
+<section class="cities" id="topluluk">
+  <div class="container">
+    <div class="cities__top">
+      <p class="section-label reveal">Topluluğumuz Büyüyor</p>
+      <h2 class="cities__heading reveal">Farklı şehirlerde, aynı yolculukta buluşuyoruz.</h2>
+    </div>
+    <div class="cities__strip reveal">
+      <!-- City 1: Istanbul -->
+      <div class="city-item">
+        <svg class="city-svg" viewBox="0 0 80 80" fill="none">
+          <!-- Hagia Sophia silhouette -->
+          <rect x="25" y="52" width="30" height="20" fill="#2C1A0E" opacity="0.18"/>
+          <path d="M 25 52 C 25 40, 40 34, 55 52Z" fill="#2C1A0E" opacity="0.18"/>
+          <rect x="36" y="28" width="8" height="24" fill="#2C1A0E" opacity="0.15"/>
+          <path d="M 35 28 C 35 22, 40 18, 45 28Z" fill="#2C1A0E" opacity="0.15"/>
+          <rect x="18" y="44" width="6" height="28" fill="#2C1A0E" opacity="0.12"/>
+          <rect x="56" y="44" width="6" height="28" fill="#2C1A0E" opacity="0.12"/>
+          <!-- Crescent -->
+          <path d="M 40 12 C 37 9, 33 9, 32 12 C 35 10, 39 11, 40 14Z" fill="#C8273D" opacity="0.5"/>
+          <!-- Heart dot above -->
+          <circle cx="40" cy="6" r="3" fill="#C8273D" opacity="0.4"/>
+        </svg>
+        <span>İstanbul</span>
+      </div>
+      <!-- Dotted connection line -->
+      <div class="city-line"><svg viewBox="0 0 60 20" fill="none"><path d="M 5 10 C 20 5, 40 15, 55 10" stroke="#C8273D" stroke-width="0.8" stroke-dasharray="3 4" stroke-linecap="round" opacity="0.5"/><path d="M 30 10 L 30 7 L 27 9 L 30 7 L 33 9" stroke="#C8273D" stroke-width="0.6" opacity="0.4"/></svg></div>
+
+      <!-- City 2: Ankara -->
+      <div class="city-item">
+        <svg class="city-svg" viewBox="0 0 80 80" fill="none">
+          <!-- Anıtkabir simplified -->
+          <rect x="15" y="55" width="50" height="15" fill="#2C1A0E" opacity="0.16"/>
+          <rect x="22" y="42" width="36" height="13" fill="#2C1A0E" opacity="0.14"/>
+          <rect x="18" y="48" width="6" height="22" fill="#2C1A0E" opacity="0.12"/>
+          <rect x="56" y="48" width="6" height="22" fill="#2C1A0E" opacity="0.12"/>
+          <path d="M 22 42 L 28 32 L 52 32 L 58 42Z" fill="#2C1A0E" opacity="0.12"/>
+          <circle cx="40" cy="8" r="3" fill="#C8273D" opacity="0.4"/>
+        </svg>
+        <span>Ankara</span>
+      </div>
+      <div class="city-line"><svg viewBox="0 0 60 20" fill="none"><path d="M 5 10 C 20 15, 40 5, 55 10" stroke="#C8273D" stroke-width="0.8" stroke-dasharray="3 4" stroke-linecap="round" opacity="0.5"/></svg></div>
+
+      <!-- City 3: Izmir -->
+      <div class="city-item">
+        <svg class="city-svg" viewBox="0 0 80 80" fill="none">
+          <!-- Clock tower -->
+          <rect x="34" y="30" width="12" height="40" fill="#2C1A0E" opacity="0.16"/>
+          <path d="M 30 30 L 34 22 L 46 22 L 50 30Z" fill="#2C1A0E" opacity="0.14"/>
+          <!-- Clock face -->
+          <circle cx="40" cy="44" r="6" stroke="#2C1A0E" stroke-width="0.7" opacity="0.3"/>
+          <rect x="20" y="62" width="40" height="8" fill="#2C1A0E" opacity="0.1"/>
+          <circle cx="40" cy="8" r="3" fill="#C8273D" opacity="0.4"/>
+        </svg>
+        <span>İzmir</span>
+      </div>
+      <div class="city-line"><svg viewBox="0 0 60 20" fill="none"><path d="M 5 10 C 20 5, 40 15, 55 10" stroke="#C8273D" stroke-width="0.8" stroke-dasharray="3 4" stroke-linecap="round" opacity="0.5"/><circle cx="30" cy="10" r="3" fill="#C8273D" opacity="0.3"/></svg></div>
+
+      <!-- City 4: Hatay -->
+      <div class="city-item">
+        <svg class="city-svg" viewBox="0 0 80 80" fill="none">
+          <!-- Church silhouette -->
+          <rect x="25" y="42" width="30" height="28" fill="#2C1A0E" opacity="0.16"/>
+          <path d="M 25 42 L 40 26 L 55 42Z" fill="#2C1A0E" opacity="0.14"/>
+          <rect x="37" y="18" width="6" height="16" fill="#2C1A0E" opacity="0.14"/>
+          <path d="M 36 18 L 40 12 L 44 18Z" fill="#2C1A0E" opacity="0.12"/>
+          <rect x="32" y="55" width="16" height="15" fill="#F8F2E8" opacity="0.8"/>
+          <circle cx="40" cy="8" r="3" fill="#C8273D" opacity="0.4"/>
+        </svg>
+        <span>Hatay</span>
+      </div>
+      <div class="city-line"><svg viewBox="0 0 60 20" fill="none"><path d="M 5 10 C 20 15, 40 5, 55 10" stroke="#C8273D" stroke-width="0.8" stroke-dasharray="3 4" stroke-linecap="round" opacity="0.5"/></svg></div>
+
+      <!-- City 5: Nürnberg -->
+      <div class="city-item">
+        <svg class="city-svg" viewBox="0 0 80 80" fill="none">
+          <!-- Castle/medieval silhouette -->
+          <rect x="16" y="50" width="48" height="20" fill="#2C1A0E" opacity="0.16"/>
+          <rect x="18" y="38" width="10" height="30" fill="#2C1A0E" opacity="0.14"/>
+          <rect x="35" y="35" width="10" height="32" fill="#2C1A0E" opacity="0.14"/>
+          <rect x="52" y="38" width="10" height="30" fill="#2C1A0E" opacity="0.14"/>
+          <path d="M 18 38 L 23 30 L 28 38Z" fill="#2C1A0E" opacity="0.12"/>
+          <path d="M 35 35 L 40 27 L 45 35Z" fill="#2C1A0E" opacity="0.12"/>
+          <path d="M 52 38 L 57 30 L 62 38Z" fill="#2C1A0E" opacity="0.12"/>
+          <!-- Battlements -->
+          <rect x="18" y="36" width="4" height="4" fill="#2C1A0E" opacity="0.14"/>
+          <rect x="24" y="36" width="4" height="4" fill="#2C1A0E" opacity="0.14"/>
+          <circle cx="40" cy="8" r="3" fill="#C8273D" opacity="0.4"/>
+        </svg>
+        <span>Almanya / Nürnberg</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer" id="etkinlikler">
+  <div class="footer__wc-blob footer__wc-blob--1" aria-hidden="true"></div>
+  <div class="footer__wc-blob footer__wc-blob--2" aria-hidden="true"></div>
+
+  <div class="footer__heart-illo" aria-hidden="true">
+    <svg viewBox="0 0 280 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Large watercolor heart -->
+      <path d="M 140 160 C 90 125, 48 100, 48 68 C 48 44, 68 28, 90 44 C 105 54, 130 74, 140 74 C 150 74, 175 54, 190 44 C 212 28, 232 44, 232 68 C 232 100, 190 125, 140 160Z" fill="#C8273D" opacity="0.18" filter="url(#f-blur-xl)"/>
+      <!-- Hand sketches / reaching hands -->
+      <path d="M 60 140 C 70 130, 82 128, 88 136 C 92 140, 90 148, 84 150" stroke="#2C1A0E" stroke-width="0.8" stroke-linecap="round" opacity="0.3"/>
+      <path d="M 84 150 C 78 155, 72 154, 68 148" stroke="#2C1A0E" stroke-width="0.8" stroke-linecap="round" opacity="0.3"/>
+      <!-- Text above heart -->
+      <text x="100" y="185" fill="#C8273D" font-family="Dancing Script, cursive" font-size="22" opacity="0.5">Ben'den Biz'e</text>
+    </svg>
+  </div>
+
+  <div class="container">
+    <div class="footer__grid">
+      <!-- Logo col -->
+      <div class="footer__col footer__col--logo">
+        <a href="#" class="nav__logo footer__logo">
+          <span class="logo-circle">We</span>
+          <span class="logo-wordmark">ACADEMY</span>
+        </a>
+        <p class="footer__tagline">Bilgiyi yaşama dönüştüren, şefkati bir öğrenme ve dönüşüm ekosistemine taşıyan bir akademi.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="11" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="8"/><path d="M12 17 V11 C12 9 13 8 15 8 C17 8 17 9 17 11 V17"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9 L16 12 L10 15 Z" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4 L20 20 M20 4 L4 20"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M13 22 V12 H16 L16.5 9 H13 V7 C13 6, 14 6, 15 6 H16 V3 C15 3, 14 3, 13 3 C11 3, 9 5, 9 7 V9 H7 V12 H9 V22"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Keşfet -->
+      <div class="footer__col">
+        <h4 class="footer__col-title">Keşfet</h4>
+        <ul class="footer__links">
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#egitmenler">Eğitmenlerimiz</a></li>
+          <li><a href="#">Etkinlikler</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#topluluk">Topluluk</a></li>
+        </ul>
+      </div>
+
+      <!-- Destek -->
+      <div class="footer__col">
+        <h4 class="footer__col-title">Destek</h4>
+        <ul class="footer__links">
+          <li><a href="#">S.S.S</a></li>
+          <li><a href="#">İletişim</a></li>
+          <li><a href="#">Kullanım Koşulları</a></li>
+          <li><a href="#">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+
+      <!-- Bize Ulaşın -->
+      <div class="footer__col">
+        <h4 class="footer__col-title">Bize Ulaşın</h4>
+        <ul class="footer__contact">
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M2 6 L10 12 L18 6"/></svg>
+            <a href="mailto:info@weacademy.com">info@weacademy.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 2 C4 2, 2 4, 2 6 C2 14, 6 18, 14 18 C16 18, 18 16, 18 14 L15 11 C14 10, 12 11, 12 11 C11 12, 10 13, 9 12 L8 11 C7 10, 8 9, 8 8 Z"/></svg>
+            <a href="tel:+905561234567">+90 556 123 45 67</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M10 2 C7 2, 4 5, 4 8 C4 13, 10 18, 10 18 C10 18, 16 13, 16 8 C16 5, 13 2, 10 2Z"/><circle cx="10" cy="8" r="2.5"/></svg>
+            <span>Maslak Mah. Büyükdere Cad.<br>No:123 Sarıyer / İstanbul</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2026 We Academy. Tüm hakları saklıdır.</p>
+      <p class="footer__made">İyilik ve Bilgelik Akademisi</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
